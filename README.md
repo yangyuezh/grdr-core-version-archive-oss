@@ -4,6 +4,16 @@
 
 [Browse the v4.5.9 source code](https://github.com/yangyuezh/grdr-core-version-archive-oss/tree/v4.5.9) · [Inspect the variable lookup and retrieval test](https://github.com/yangyuezh/grdr-core-version-archive-oss/blob/v4.5.9/tests/test_distributed_runtime.py#L326-L335) · [Read the World Bank case record](https://github.com/yangyuezh/grdr-core-version-archive-oss/blob/bbd53cc2d606b6464b08102fdc7189eeffbcc8af/README.md#L124)
 
+**Run the live population example** from the root of a clone with Python 3 and internet access.
+
+```sh
+python3 examples/wdi_population.py
+```
+
+The example reads GRDR’s public v0.1.0 prototype registry at a fixed revision, resolves population size to the WDI indicator `SP.POP.TOTL`, and queries the live World Bank API. The case record above also covers the earlier offline test. [Example code](examples/wdi_population.py) · [Archived GRDR variable](https://github.com/yangyuezh/grdr-core-version-archive-oss/blob/4623a180c3db1413152ec8e7225777b8f8a8733d/registry/variables.jsonl#L1)
+
+With WDI’s November 11, 2026 source update, the API returned **336,755,052 people in 2023** and **340,003,797 in 2024**. Future revisions can change these estimates. [Check both years in the official API](https://api.worldbank.org/v2/country/USA/indicator/SP.POP.TOTL?source=2&date=2023%3A2024&format=json)
+
 本仓库是 GRDR 的软件工程审计档案，不是运行时 Core、数据库知识仓库或原始观测数据镜像。
 
 它完整保存了 GRDR 从最早可核验的 `v0.1.0` 原型，到当前稳定 Core `v4.5.9` 的 Git 对象、版本谱系、审计标签、GitHub 归档 Release、文件树指纹、来源映射和恢复方法。这是 GRDR 第一次从零开发成功的 AI Agent 项目的永久工程档案，也是以后其他项目可以复用的版本审计范本。
