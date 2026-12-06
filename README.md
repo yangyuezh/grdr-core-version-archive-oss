@@ -1,5 +1,9 @@
 # GRDR Core Version Audit Archive
 
+**GRDR helps AI agents find the right variable for a research question and retrieve the data.** For example, we tested GRDR on a World Bank population query for the United States in 2023 and 2024. Both the online query and the archived snapshot returned one observation per year.
+
+[Browse the v4.5.9 source code](https://github.com/yangyuezh/grdr-core-version-archive-oss/tree/v4.5.9) · [Inspect the variable lookup and retrieval test](https://github.com/yangyuezh/grdr-core-version-archive-oss/blob/v4.5.9/tests/test_distributed_runtime.py#L326-L335) · [Read the World Bank case record](https://github.com/yangyuezh/grdr-core-version-archive-oss/blob/bbd53cc2d606b6464b08102fdc7189eeffbcc8af/README.md#L124)
+
 本仓库是 GRDR 的软件工程审计档案，不是运行时 Core、数据库知识仓库或原始观测数据镜像。
 
 它完整保存了 GRDR 从最早可核验的 `v0.1.0` 原型，到当前稳定 Core `v4.5.9` 的 Git 对象、版本谱系、审计标签、GitHub 归档 Release、文件树指纹、来源映射和恢复方法。这是 GRDR 第一次从零开发成功的 AI Agent 项目的永久工程档案，也是以后其他项目可以复用的版本审计范本。
